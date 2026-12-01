@@ -1,0 +1,15 @@
+person14_1   none   vit 0.80  ours 0.80
+person14_1   night  vit 0.28  ours 0.82
+person14_1   fog    vit 0.62  ours 0.62
+car7         none   vit 0.00  ours 0.00
+car7         night  vit 0.00  ours 0.78
+car7         fog    vit 0.00  ours 0.00
+car14        none   vit 0.01  ours 0.01
+car14        night  vit 0.00  ours 0.01
+car14        fog    vit 0.00  ours 0.01
+person16     none   vit 0.82  ours 0.82
+person16     night  vit 0.78  ours 0.79
+person16     fog    vit 0.82  ours 0.82
+uav1_2       none   vit 0.00  ours 0.34
+uav1_2       night  vit 0.10  ours 0.18
+uav1_2       fog    vit 0.30  ours 0.31

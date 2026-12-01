@@ -1,0 +1,22 @@
+bike1        AUC 0.768  P@20 0.932
+bird1        AUC 0.030  P@20 0.506
+car1         AUC 0.711  P@20 0.903
+car3         AUC 0.779  P@20 0.980
+car6         AUC 0.864  P@20 0.989
+car8         AUC 0.880  P@20 1.000
+car9         AUC 0.789  P@20 0.984
+car16        AUC 0.868  P@20 0.999
+group1       AUC 0.530  P@20 0.759
+group2       AUC 0.638  P@20 0.925
+group3       AUC 0.618  P@20 0.986
+person2      AUC 0.700  P@20 0.997
+person4      AUC 0.805  P@20 0.995
+person5      AUC 0.873  P@20 1.000
+person7      AUC 0.754  P@20 0.987
+person14     AUC 0.722  P@20 0.913
+person17     AUC 0.758  P@20 0.998
+person19     AUC 0.708  P@20 0.887
+person20     AUC 0.713  P@20 0.807
+uav1         AUC 0.385  P@20 0.588
+
+c123: 20 seqs  AUC 0.695  P@20 0.907  9.1 FPS (incl. image loading)

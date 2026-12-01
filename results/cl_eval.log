@@ -1,0 +1,3 @@
+Components 1+3, no continual learning: day A 0.666  night 0.714  fog 0.724  day B 0.591  | Average Accuracy 0.674  Forgetting +0.000
+Components 1+2+3, learn from conf >= 0.7: day A 0.664  night 0.714  fog 0.725  day B 0.585  | Average Accuracy 0.672  Forgetting +0.005  (71 updates)
+Components 1+2+3, learn from conf >= 0.5: day A 0.660  night 0.712  fog 0.723  day B 0.585  | Average Accuracy 0.670  Forgetting -0.006  (117 updates)

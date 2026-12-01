@@ -1,0 +1,5 @@
+torch==2.7.1
+torchvision==0.22.1
+timm==0.9.10
+opencv-python==4.13.0.92
+numpy==2.4.4

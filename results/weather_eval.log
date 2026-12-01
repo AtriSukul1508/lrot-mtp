@@ -1,0 +1,15 @@
+none            C1 0.675  C1+3 0.675  C1+2+3 0.675   sequences: bike2 car6_5 person4_1 truck1 person3_s
+rain            C1 0.669  C1+3 0.670  C1+2+3 0.667   sequences: bike2 car6_5 person4_1 truck1 person3_s
+rain_light      C1 0.675  C1+3 0.676  C1+2+3 0.671   sequences: bike2 car6_5 person4_1 truck1 person3_s
+rain_heavy      C1 0.650  C1+3 0.664  C1+2+3 0.659   sequences: bike2 car6_5 person4_1 truck1 person3_s
+rain_slow       C1 0.673  C1+3 0.670  C1+2+3 0.670   sequences: bike2 car6_5 person4_1 truck1 person3_s
+rain_fast       C1 0.663  C1+3 0.660  C1+2+3 0.660   sequences: bike2 car6_5 person4_1 truck1 person3_s
+snow            C1 0.664  C1+3 0.653  C1+2+3 0.658   sequences: bike2 car6_5 person4_1 truck1 person3_s
+snow_light      C1 0.668  C1+3 0.670  C1+2+3 0.661   sequences: bike2 car6_5 person4_1 truck1 person3_s
+snow_heavy      C1 0.645  C1+3 0.617  C1+2+3 0.615   sequences: bike2 car6_5 person4_1 truck1 person3_s
+snow_slow       C1 0.658  C1+3 0.659  C1+2+3 0.659   sequences: bike2 car6_5 person4_1 truck1 person3_s
+snow_fast       C1 0.618  C1+3 0.566  C1+2+3 0.621   sequences: bike2 car6_5 person4_1 truck1 person3_s
+rain_fog        C1 0.644  C1+3 0.653  C1+2+3 0.651   sequences: bike2 car6_5 person4_1 truck1 person3_s
+snow_fog        C1 0.565  C1+3 0.575  C1+2+3 0.569   sequences: bike2 car6_5 person4_1 truck1 person3_s
+night_rain_fog  C1 0.608  C1+3 0.620  C1+2+3 0.603   sequences: bike2 car6_5 person4_1 truck1 person3_s
+night_snow_fog  C1 0.554  C1+3 0.594  C1+2+3 0.557   sequences: bike2 car6_5 person4_1 truck1 person3_s

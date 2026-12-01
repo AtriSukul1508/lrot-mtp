@@ -1,0 +1,5 @@
+person14_1  Baseline: ORTrack (DeiT-Tiny): all 0.1456 | Ours (Components 1+2+3): all 0.1456 | hidden 50-61, after: Baseline: ORTrack (DeiT-Tiny) 0.0013 | Ours (Components 1+2+3) 0.0013
+car7        Baseline: ORTrack (DeiT-Tiny): all 0.1793 | Ours (Components 1+2+3): all 0.7298 | hidden 77-89, after: Baseline: ORTrack (DeiT-Tiny) 0.0000 | Ours (Components 1+2+3) 0.7214
+person16    Baseline: ORTrack (DeiT-Tiny): all 0.2833 | Ours (Components 1+2+3): all 0.1262 | hidden 51-76, after: Baseline: ORTrack (DeiT-Tiny) 0.1938 | Ours (Components 1+2+3) 0.0103
+car14       Baseline: ORTrack (DeiT-Tiny): all 0.4763 | Ours (Components 1+2+3): all 0.4765 | hidden 273-297, after: Baseline: ORTrack (DeiT-Tiny) 0.0078 | Ours (Components 1+2+3) 0.0079
+uav1_2      Baseline: ORTrack (DeiT-Tiny): all 0.4696 | Ours (Components 1+2+3): all 0.4735 | hidden 206-215, after: Baseline: ORTrack (DeiT-Tiny) 0.3282 | Ours (Components 1+2+3) 0.3534
